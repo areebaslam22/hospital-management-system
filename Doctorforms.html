@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Information Form</title>
+    <link rel="stylesheet" type="text/css" href="styleform.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="FirstPages.html" class="logo">
+            <img src="C:\xampp\htdocs\mubshar\Fatima_Shamshad_231400047_F\project\images1\360_F_514364850_xLOQX6SOY2qcjAIc.png" alt="Medical Symbol">
+        </a>
+        <ul class="nav-links">
+            <li><a href="FirstPages.html">Home</a></li>
+            <li><a href="Objectives.html">Objectives</a></li>
+            <li><a href="Appointments.html">Appointments</a></li>
+            <li><a href="Billings.html">Billing Information</a></li>
+            <li><a href="Doctor.html">Doctor Information</a></li>
+        </ul>
+    </header>
+
+    <div class="container">
+        <form class="form" method="POST" action="doctor_operation.php">
+            <fieldset>
+                <legend>Doctor Information</legend>
+                <label for="doctor_name">Doctor Name:</label>
+                <input type="text" id="doctor_name" name="doctor_name" required>
+
+                <div class="gender-container">
+                    <label for="gender">Gender:</label>
+                    <label>
+                        <input type="radio" id="male" name="gender" value="male" required> Male
+                    </label>
+                    <label>
+                        <input type="radio" id="female" name="gender" value="female" required> Female
+                    </label>
+                    <label>
+                        <input type="radio" id="other" name="gender" value="other" required> Other
+                    </label>
+                </div>
+
+                <label for="qualification">Qualification:</label>
+                <input type="text" id="qualification" name="qualification" required>
+
+                <label for="date_of_joining">Date of Joining:</label>
+                <input type="date" id="date_of_joining" name="date_of_joining" required>
+
+                <label for="speciality">Speciality:</label>
+                <input type="text" id="speciality" name="speciality" required>
+
+                <label for="medical_license">Medical License:</label>
+                <input type="text" id="medical_license" name="medical_license" required>
+            </fieldset>
+            <button type="submit" value="insert" name="insert">Submit Doctor</button>
+        </form>
+    </div>
+    <footer class="footer">
+        <p>&copy; 2024 Cheema Hospital. All rights reserved.</p>
+    </footer>
+</body>
+</html>

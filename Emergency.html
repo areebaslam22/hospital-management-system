@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Services - Cheema Hospital</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #fafafa;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Header & Navigation */
+        .header {
+            background-color: #333;
+            padding: 20px 0;
+            border-bottom: 1px solid #eaeaea;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .navbar .logo img {
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links li {
+            margin: 0;
+        }
+
+        .nav-links a {
+            color: whitesmoke;
+            text-decoration: none;
+            padding: 10px 15px;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #007BFF;
+        }
+
+        /* Emergency Page Styles */
+        .main-content {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .emergency h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            color: #444;
+        }
+
+        .emergency p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+            color: #666;
+        }
+
+        .emergency-contact {
+            background-color: #f8d7da;
+            color: #721c24;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #f5c6cb;
+            margin-bottom: 30px;
+        }
+
+        .emergency-contact h2 {
+            margin-top: 0;
+        }
+
+        .emergency-services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .service-item {
+            background-color: #ffffff;
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 8px;
+            flex: 1 1 45%;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-item h3 {
+            color: #444;
+            margin-bottom: 10px;
+        }
+
+        .service-item p {
+            color: #666;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #f4f4f4;
+            padding: 20px 0;
+            text-align: center;
+            border-top: 1px solid #eaeaea;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        .footer p {
+            margin: 0;
+            color: #666;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .emergency-services {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="FirstPages.html" class="logo">
+                <img src="C:\Users\searlco\Desktop\frontend\images\360_F_514364850_xLOQX6SOY2qcjAIc.png" alt="Medical Symbol">
+            </a>
+            <ul class="nav-links">
+                <li><a href="FirstPages.html">Home</a></li>
+                <li><a href="Objectives.html">Objectives</a></li>
+                <li><a href="Appointments.html">Appointments</a></li>
+                <li><a href="Billings.html">Billing Information</a></li>
+                <li><a href="Emergency.html">Emergency</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section class="emergency">
+            <h1>Emergency Services</h1>
+            <p>If you are facing a medical emergency, please contact our emergency department immediately. We are here to help you 24/7.</p>
+
+            <div class="emergency-contact">
+                <h2>Emergency Contact Number: +1 800 123 4567</h2>
+                <p>Our emergency hotline is available 24 hours a day, 7 days a week. Please do not hesitate to call if you need urgent medical assistance.</p>
+            </div>
+
+            <div class="emergency-services">
+                <div class="service-item">
+                    <h3>Ambulance Services</h3>
+                    <p>Our fully-equipped ambulances are available around the clock to respond to any emergency call.</p>
+                </div>
+
+                <div class="service-item">
+                    <h3>Emergency Room</h3>
+                    <p>Our emergency room is staffed with experienced doctors and nurses, ready to provide immediate care.</p>
+                </div>
+
+                <div class="service-item">
+                    <h3>Trauma Care</h3>
+                    <p>We offer specialized care for trauma patients, including surgical and intensive care support.</p>
+                </div>
+
+                <div class="service-item">
+                    <h3>On-Call Specialists</h3>
+                    <p>Our hospital has a team of on-call specialists available to provide expert care in all areas of medicine.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Cheema Hospital. All rights reserved.</p>
+    </footer>
+</body>
+</html>

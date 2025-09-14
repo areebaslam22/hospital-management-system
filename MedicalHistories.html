@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical History Form</title>
+    <link rel="stylesheet" type="text/css" href="styleform.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="FirstPages.html" class="logo">
+            <img src="C:\xampp\htdocs\mubshar\Fatima_Shamshad_231400047_F\project\images1\360_F_514364850_xLOQX6SOY2qcjAIc.png" alt="Medical Symbol">
+        </a>
+        <ul class="nav-links">
+            <li><a href="FirstPages.html">Home</a></li>
+            <li><a href="Objectives.html">Objectives</a></li>
+            <li><a href="Appointment.html">Appointments</a></li>
+            <li><a href="Billings.html">Billing Information</a></li>
+        </ul>
+    </header>
+
+    <div class="container">
+        <form class="form" method="POST" action="medicalhistory_operation.php">
+            <fieldset>
+                <legend>Patient Information</legend>
+                <label for="patient_name">Patient Name:</label>
+                <input type="text" id="patient_name" name="patient_name" required>
+            </fieldset>
+            <fieldset>
+                <legend>Medical History Details</legend>
+                <label for="past_surgeries">Past Surgeries:</label>
+                <textarea id="past_surgeries" name="past_surgeries" required></textarea>
+                <label for="diagnosis_date">Diagnosis Date:</label>
+                <input type="date" id="diagnosis_date" name="diagnosis_date" required>
+                <label for="treatment">Treatment:</label>
+                <textarea id="treatment" name="treatment" required></textarea>
+                <label for="medication">Medication:</label>
+                <textarea id="medication" name="medication" required></textarea>
+            </fieldset>
+            <button type="submit" value="insert" name="insert">Submit Medical History</button>
+        </form>
+    </div>
+    <footer class="footer">
+        <p>&copy; 2024 Cheema Hospital. All rights reserved.</p>
+    </footer>
+</body>
+</html>

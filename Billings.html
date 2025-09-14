@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billing Information Form</title>
+    <link rel="stylesheet" type="text/css" href="styleform.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="FirstPages.html" class="logo">
+            <img src="C:\xampp\htdocs\mubshar\Fatima_Shamshad_231400047_F\project\images1\360_F_514364850_xLOQX6SOY2qcjAIc.png" alt="Medical Symbol">
+        </a>
+        <ul class="nav-links">
+            <li><a href="FirstPages.html">Home</a></li>
+            <li><a href="Objectives.html">Objectives</a></li>
+            <li><a href="Appointments.html">Appointments</a></li>
+            <li><a href="Billings.html">Billing Information</a></li>
+        </ul>
+    </header>
+
+    <div class="container">
+        <form class="form" method="POST" action="billing_operation.php">
+            <fieldset>
+                <legend>Patient Information</legend>
+                <label for="patient_id">Patient ID:</label>
+                <input type="text" id="patient_id" name="patient_id" required>
+                <label for="patient_name">Patient Name:</label>
+                <input type="text" id="patient_name" name="patient_name" required>
+            </fieldset>
+            <fieldset>
+                <legend>Appointment Information</legend>
+                <label for="appointment_id">Appointment ID:</label>
+                <input type="text" id="appointment_id" name="appointment_id" required>
+            </fieldset>
+            <fieldset>
+                <legend>Billing Details</legend>
+                <label for="total_amount">Total Amount:</label>
+                <input type="text" id="total_amount" name="total_amount" required>
+                <label for="date_issued">Date Issued:</label>
+                <input type="date" id="date_issued" name="date_issued" required>
+                <label for="payment_status">Payment Status:</label>
+                <select id="payment_status" name="payment_status" required>
+                    <option value="paid">Paid</option>
+                    <option value="unpaid">Unpaid</option>
+                    <option value="pending">Pending</option>
+                </select>
+                <label for="payment_method">Payment Method:</label>
+                <select id="payment_method" name="payment_method" required>
+                    <option value="credit_card">Credit Card</option>
+                    <option value="debit_card">Debit Card</option>
+                    <option value="cash">Cash</option>
+                    <option value="insurance">Insurance</option>
+                    <option value="other">Other</option>
+                </select>
+            </fieldset>
+            <button type="submit" value="insert" name="insert">Submit Billing</button>
+        </form>
+    </div>
+    <footer class="footer">
+        <p>&copy; 2024 Cheema Hospital. All rights reserved.</p>
+    </footer>
+</body>
+</html>

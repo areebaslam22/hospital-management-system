@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sliding Page</title>
+    <style>
+        /* Styling for the body */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #333;
+            color: whitesmoke;
+            font-family: 'Arial', sans-serif;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Sliding container styling */
+        .slide-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        /* Styling for the text */
+        .welcome-text {
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+        }
+
+        /* Styling for the button */
+        .continue-button {
+            padding: 10px 20px;
+            font-size: 1.2rem;
+            color: #333;
+            background-color: whitesmoke;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .continue-button:hover {
+            background-color: #ccc;
+        }
+    </style>
+</head>
+<body>
+    <!-- Sliding Page Container -->
+    <div class="slide-container">
+        <div class="welcome-text">
+            <h1>Welcome to Cheema Hospital Management System</h1>
+            <p>Your Health, Our Priority</p>
+        </div>
+        <!-- Manual continue button -->
+        <button class="continue-button" onclick="goToNextPage()"><a href="FirstPages.html" style="text-decoration: none;">Continue</a></button>
+        
+    </div>
+
+    <script>
+        // Function to redirect to the FrontPages.html
+        function goToNextPage() {
+            window.location.href = "FristPages.html";
+        }
+    </script>
+</body>
+</html>

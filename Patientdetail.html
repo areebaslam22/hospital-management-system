@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>patient detai</title>
+    <style>
+        /* Global Styles */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: light grey;/* Light grey background */
+            color: #333;
+        }
+
+        /* Header and Navigation Styles */
+        .header {
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            background-color: #333; /* Light blue */
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .header img {
+            height: 40px;
+            width: 40px;
+            border-radius: 60px;
+            margin-right: 15px;
+        }
+
+        .header ul {
+            list-style-type: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+
+        .header ul li {
+            margin-right: 20px;
+        }
+
+        .header ul li a {
+            text-decoration: none;
+            color: white;
+            padding: 8px;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+
+        .header ul li a:hover {
+            background-color: #575757;
+        }
+
+        /* Flexbox Container Styles */
+        .flex-container {
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .flex-item {
+            background-color: #FFFFFF; /* White background for cards */
+            padding: 20px;
+            height: 220px;
+            width: 220px;
+            margin: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.5s, box-shadow 0.5s;
+        }
+
+        .flex-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .flex-item img {
+            height: 150px;
+            width: 150px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+
+        .flex-item h2 a {
+            color: #333; /* Light blue text */
+            text-decoration: none;
+            font-size: 1.1rem;
+        }
+
+        .flex-item h2 a:hover {
+            text-decoration: underline;
+        }
+        .footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+    border-top: 2px solid #eaeaea;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    height: 10px;
+}
+
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <div class="header">
+        <img src="C:\Users\searlco\Desktop\frontend\images\360_F_514364850_xLOQX6SOY2qcjAIc.png" alt="Logo">
+        <ul>
+            <li><a href="FirstPages.html">Home</a></li>
+            <li><a href="Objectives.html">Objectives</a></li>
+            <li><a href="MedicalHistories.html">Medical history</a></li>
+            <li><a href="helpus.html">Help Us</a></li>
+        </ul>
+    </div><br><br>
+
+    <!-- Main Content Section -->
+    <center><h1 style="color:#333;text-decoration: none; margin: 20px 0;">Hospital Management System</h1></center>
+    <div class="flex-container">
+        <!-- Appointments Section -->
+        <div class="flex-item">
+            <img src="C:\xampp\htdocs\mubshar\Fatima_Shamshad_231400047_F\project\images1\Untitled (ap).png" alt="Appointments">
+            <h2><a href="AppointmentAdmin.html">Appointments</a></h2>
+        </div>
+        <!-- Billing Information Section -->
+        <div class="flex-item">
+            <img src="C:\xampp\htdocs\mubshar\Fatima_Shamshad_231400047_F\project\images1\Untitled (56).png" alt="Billing Information">
+            <h2><a href="Billings.html">Billing Information</a></h2>
+        </div>
+        <!-- Specialists Section -->
+        <div class="flex-item">
+            <img src="C:\xampp\htdocs\mubshar\Fatima_Shamshad_231400047_F\project\images1\Untitled (5545).png" alt="Specialists">
+            <h2><a href="PatientFormAdmin.html">New patient</a></h2>
+        </div>
+    </div>
+    <br><br><br><br>
+
+
+    <footer class="footer">
+        <p>&copy; 2024 Cheema Hospital. All rights reserved.</p>
+    </footer>
+</body>
+</html>

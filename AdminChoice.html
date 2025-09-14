@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <style>
+        /* Global Styles */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #333;
+            color: whitesmoke;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Admin Dashboard Container */
+        .dashboard-container {
+            text-align: center;
+            background-color: #444;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Styling for the title */
+        .dashboard-title {
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
+
+        /* Button Styling */
+        .dashboard-button {
+            background-color: whitesmoke;
+            color: #333;
+            border: none;
+            padding: 15px 30px;
+            margin: 10px;
+            font-size: 1.1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .dashboard-button:hover {
+            background-color: #ccc;
+        }
+    </style>
+</head>
+<body>
+    <!-- Admin Dashboard Container -->
+    <div class="dashboard-container">
+        <h1 class="dashboard-title">Admin Dashboard</h1>
+        <!-- Patient Details Button -->
+        <button class="dashboard-button" onclick="window.location.href='Patientdetail.html'">Patient Details</button>
+        <!-- Doctor Details Button -->
+        <button class="dashboard-button" onclick="window.location.href='DoctorDetail.html'">Doctor Details</button>
+    </div>
+</body>
+</html>

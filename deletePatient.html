@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient update Form</title>
+    <link rel="stylesheet" type="text/css" href="styleform.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="FirstPages.html" class="logo">
+            <img src="C:\xampp\htdocs\mubshar\Fatima_Shamshad_231400047_F\project\images1\360_F_514364850_xLOQX6SOY2qcjAIc.png" alt="Medical Symbol">
+        </a>
+        <ul class="nav-links">
+            <li><a href="FirstPages.html">Home</a></li>
+            <li><a href="Objectives.html">Objectives</a></li>
+            <li><a href="Appointments.html">Appointments</a></li>
+            <li><a href="Billings.html">Billing Information</a></li>
+            <li><a href="Doctor.html">Doctor Information</a></li>
+            <li><a href="Patient.html">Patient Information</a></li>
+        </ul>
+    </header>
+
+    <div class="container">
+        <form class="form" method="POST" action="patient_operation.php">
+            <fieldset>
+                <legend style="font-size: 20px;">Patient Information</legend>
+
+                <div class="name-container">
+                    <div>
+                    	<label for="Patient_Id">Patient-Id</label>
+                        <input type="text" id="patient_Id" name="patient_Id" required>
+                    </div><!-- <div>
+                        <label for="first_name">First Name:</label>
+                        <input type="text" id="first_name" name="first_name" required>
+                    </div>
+                    <div>
+                        <label for="last_name">Last Name:</label>
+                        <input type="text" id="last_name" name="last_name" required>
+                    </div> -->
+                
+               
+                
+            </fieldset>
+            <button type="submit" name="delete" value="delete">delete Patient</button>
+            
+           
+        </form>
+    </div>
+    
+    <footer class="footer">
+        <p>&copy; 2024 Cheema Hospital. All rights reserved.</p>
+    </footer>
+</body>
+</html>

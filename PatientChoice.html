@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Choice</title>
+    <style>
+        /* Global Styles */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #333;
+            color: whitesmoke;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Patient Choice Container */
+        .choice-container {
+            text-align: center;
+            background-color: #444;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Styling for the title */
+        .choice-title {
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
+
+        /* Button Styling */
+        .choice-button {
+            background-color: whitesmoke;
+            color: #333;
+            border: none;
+            padding: 15px 30px;
+            margin: 10px;
+            font-size: 1.1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .choice-button:hover {
+            background-color: #ccc;
+        }
+    </style>
+</head>
+<body>
+    <!-- Patient Choice Container -->
+    <div class="choice-container">
+        <h1 class="choice-title">Patient Choice</h1>
+        <!-- Add New Patient Button -->
+        <button class="choice-button" onclick="window.location.href='Patientforms.html'">Add New Patient</button>
+        <!-- Login Button -->
+        <button class="choice-button" onclick="window.location.href='patient.html'">Login</button>
+    </div>
+</body>
+</html>

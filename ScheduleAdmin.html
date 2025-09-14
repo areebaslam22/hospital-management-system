@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Schedule Form</title>
+    <link rel="stylesheet" type="text/css" href="styleform.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="FirstPages.html" class="logo">
+            <img src="C:\xampp\htdocs\mubshar\Fatima_Shamshad_231400047_F\project\images1\360_F_514364850_xLOQX6SOY2qcjAIc.png" alt="Medical Symbol">
+        </a>
+        <ul class="nav-links">
+            <li><a href="FirstPages.html">Home</a></li>
+            <li><a href="Objectives.html">Objectives</a></li>
+            <li><a href="Appointments.html">Appointments</a></li>
+            <li><a href="Billings.html">Billing Information</a></li>
+            <li><a href="Doctor.html">Doctor Information</a></li>
+            <li><a href="Patient.html">Patient Information</a></li>
+            <li><a href="DoctorSchedule.html">Doctor Schedule</a></li>
+        </ul>
+    </header>
+
+    <div class="container">
+        <form class="form" method="POST" action="schedule_operation.php">
+            <fieldset>
+                <legend>Doctor Information</legend>
+                <label for="doctor_id">Doctor ID:</label>
+                <input type="text" id="doctor_id" name="doctor_id" required>
+
+                <label for="doctor_name">Doctor Name:</label>
+                <input type="text" id="doctor_name" name="doctor_name" required>
+            </fieldset>
+            <fieldset>
+                <legend>Schedule Information</legend>
+                <label for="day_of_week">Day of Week:</label>
+                <select id="day_of_week" name="day_of_week" required>
+                    <option value="monday">Monday</option>
+                    <option value="tuesday">Tuesday</option>
+                    <option value="wednesday">Wednesday</option>
+                    <option value="thursday">Thursday</option>
+                    <option value="friday">Friday</option>
+                    <option value="saturday">Saturday</option>
+                    <option value="sunday">Sunday</option>
+                </select>
+
+                <label for="start_time">Start Time:</label>
+                <input type="time" id="start_time" name="start_time" required>
+
+                <label for="end_time">End Time:</label>
+                <input type="time" id="end_time" name="end_time" required>
+            </fieldset>
+            <button type="submit" value="insert" name="insert">Submit Schedule</button>
+        </form>
+    </div>
+    <footer class="footer">
+        <p>&copy; 2024 Cheema Hospital. All rights reserved.</p>
+    </footer>
+</body>
+</html>
